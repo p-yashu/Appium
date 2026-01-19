@@ -50,6 +50,7 @@ public class ExtentReportsdemo {
 
         System.out.println("git demo 10");
 
+        System.out.println("git demo 12");
         String title = driver.getTitle();
         test.info("Page title is: " + title);
 
