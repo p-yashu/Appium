@@ -45,6 +45,8 @@ public class ExtentReportsdemo {
 
         driver.get("https://rahulshettyacademy.com/");
         test.pass("Navigated to Rahul Shetty Academy website");
+        
+        System.out.println("git demo 1");
 
         String title = driver.getTitle();
         test.info("Page title is: " + title);
